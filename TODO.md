@@ -39,11 +39,9 @@
 
 프로토에서와 같이 관절을 삭제합니다. 
 
-* 스켈레탈 애니메이션
+* [스켈레탈 애니메이션](https://www.youtube.com/watch?v=1Oyk-P-VzRM)
 
 픽셀이 아니라 스켈레탈 애니메이션으로 작업하면, 업무가 아트와 애니메이터에게 분담이 됩니다.
-
-스켈레탈 애니메이션은 [여기](https://www.youtube.com/watch?v=1Oyk-P-VzRM)를 참고해주세요.
 
 ### 스킬 (40종?)
 이펙트를 가능하다면 직접 제작하지 않고 외부에서 구하는 것이 좋을 것 같습니다. 예를 들어 [CartoonFX](http://jeanmoreno.com/cartoonfx2/)라는 플러그인이 있습니다.
